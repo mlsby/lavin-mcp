@@ -1,0 +1,188 @@
+[
+  {
+    "id": "1-0",
+    "title": "Lavinkunskap - inledning",
+    "chapter": 1,
+    "description": "Introduktion till lavinkunskap och varför det är viktigt"
+  },
+  {
+    "id": "1-1",
+    "title": "Vem behöver kunskap om laviner och varför?",
+    "chapter": 1,
+    "description": "Vilka som behöver lavinkunskap och varför det är livsviktigt"
+  },
+  {
+    "id": "1-2",
+    "title": "Fakta om laviner",
+    "chapter": 1,
+    "description": "Grundläggande fakta om laviner och lavintyper"
+  },
+  {
+    "id": "1-3",
+    "title": "Hur uppstår laviner?",
+    "chapter": 1,
+    "description": "Hur och varför laviner bildas"
+  },
+  {
+    "id": "1-4",
+    "title": "Kunskapstest 1",
+    "chapter": 1,
+    "description": "Test av grundläggande lavinkunskap"
+  },
+  {
+    "id": "2-0",
+    "title": "Förberedelser - inledning",
+    "chapter": 2,
+    "description": "Introduktion till förberedelser inför tur i lavinterräng"
+  },
+  {
+    "id": "2-1",
+    "title": "Utbildning, utrustning och övning",
+    "chapter": 2,
+    "description": "Vilken utbildning, utrustning och övning som behövs"
+  },
+  {
+    "id": "2-2",
+    "title": "Informationsinsamling och turplanering",
+    "chapter": 2,
+    "description": "Hur man samlar information och planerar turer"
+  },
+  {
+    "id": "2-3",
+    "title": "Klassning av lavinterräng",
+    "chapter": 2,
+    "description": "Hur lavinterräng klassificeras och bedöms"
+  },
+  {
+    "id": "2-4",
+    "title": "Om lavinskalan",
+    "chapter": 2,
+    "description": "Den europeiska lavinskalan och dess nivåer"
+  },
+  {
+    "id": "2-5",
+    "title": "Lavinprognoser",
+    "chapter": 2,
+    "description": "Vad lavinprognoser är och var man hittar dem"
+  },
+  {
+    "id": "2-6",
+    "title": "Att förstå en lavinprognos",
+    "chapter": 2,
+    "description": "Hur man tolkar och förstår en lavinprognos"
+  },
+  {
+    "id": "2-7",
+    "title": "Lokal bedömning av lavinfara",
+    "chapter": 2,
+    "description": "Hur man gör lokala bedömningar av lavinfaran"
+  },
+  {
+    "id": "2-8",
+    "title": "Kunskapstest 2",
+    "chapter": 2,
+    "description": "Test av kunskaper om förberedelser"
+  },
+  {
+    "id": "3-0",
+    "title": "Medvetenhet och risk - inledning",
+    "chapter": 3,
+    "description": "Introduktion till riskmedvetenhet och beslutsfattande i lavinterräng"
+  },
+  {
+    "id": "3-1",
+    "title": "Beslutsfattande",
+    "chapter": 3,
+    "description": "Hur man fattar bra beslut i lavinterräng"
+  },
+  {
+    "id": "3-2",
+    "title": "Mänskliga faktorer",
+    "chapter": 3,
+    "description": "Mänskliga faktorer som påverkar beslutsfattande och riskbedömning"
+  },
+  {
+    "id": "3-3",
+    "title": "Riskhantering",
+    "chapter": 3,
+    "description": "Strategier och metoder för riskhantering"
+  },
+  {
+    "id": "3-4",
+    "title": "Kunskapstest 3",
+    "chapter": 3,
+    "description": "Test av kunskaper om riskmedvetenhet"
+  },
+  {
+    "id": "4-0",
+    "title": "Uppmärksamhet - inledning",
+    "chapter": 4,
+    "description": "Introduktion till vad man ska vara uppmärksam på i lavinterräng"
+  },
+  {
+    "id": "4-1",
+    "title": "Säkra vägval i lavinterräng",
+    "chapter": 4,
+    "description": "Hur man väljer säkra vägar genom lavinterräng"
+  },
+  {
+    "id": "4-2",
+    "title": "Var kan laviner starta?",
+    "chapter": 4,
+    "description": "Vilka platser och förhållanden som gör att laviner startar"
+  },
+  {
+    "id": "4-3",
+    "title": "Tydliga tecken på lavinfara",
+    "chapter": 4,
+    "description": "Hur man identifierar tecken på lavinfara i terrängen"
+  },
+  {
+    "id": "4-4",
+    "title": "Riskhantering ute på fjället",
+    "chapter": 4,
+    "description": "Praktisk riskhantering under tur i fjällen"
+  },
+  {
+    "id": "4-5",
+    "title": "Kunskapstest 4",
+    "chapter": 4,
+    "description": "Test av kunskaper om uppmärksamhet i lavinterräng"
+  },
+  {
+    "id": "5-0",
+    "title": "Att vara redo när det händer - inledning",
+    "chapter": 5,
+    "description": "Introduktion till lavinräddning och beredskap"
+  },
+  {
+    "id": "5-1",
+    "title": "Kamraträddning",
+    "chapter": 5,
+    "description": "Hur man genomför kamraträddning vid lavinolycka"
+  },
+  {
+    "id": "5-2",
+    "title": "Organiserad räddning",
+    "chapter": 5,
+    "description": "Hur organiserad räddning fungerar vid lavinolyckor"
+  },
+  {
+    "id": "5-3",
+    "title": "Kunskapstest 5",
+    "chapter": 5,
+    "description": "Test av kunskaper om lavinräddning"
+  },
+  {
+    "id": "6-0",
+    "title": "Filmer för repetition och summering",
+    "chapter": 6,
+    "description": "Sammanfattande filmer om lavinkunskap"
+  },
+  {
+    "id": "7-0",
+    "title": "SVELAV Lavinquiz",
+    "chapter": 7,
+    "description": "Avslutande quiz för att testa dina lavinkunskaper"
+  }
+]

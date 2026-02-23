@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lavin": {
+      "type": "http",
+      "url": "https://lavin-mcp.molsby.workers.dev/mcp"
+    }
+  }
+}
